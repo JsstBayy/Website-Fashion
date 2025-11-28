@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak Kami - Fashionista News</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #fafafa;
+      color: #333;
+    }
+    header {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    nav a:hover, nav a.active {
+      color: #f39c12;
+    }
+    .content {
+      padding: 50px 10%;
+    }
+    .content h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: #111;
+      margin-bottom: 30px;
+    }
+    form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    label {
+      font-weight: 600;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    textarea {
+      resize: vertical;
+      height: 120px;
+    }
+    .btn {
+      background-color: #f39c12;
+      color: white;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+      align-self: flex-start;
+    }
+    .btn:hover {
+      background-color: #d78b0b;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+    .map {
+      margin-top: 40px;
+      text-align: center;
+    }
+    iframe {
+      width: 100%;
+      max-width: 800px;
+      height: 350px;
+      border: none;
+      border-radius: 10px;
+    }
+    /* Tambahan styling info pribadi */
+    .info-pribadi {
+      margin-top: 40px;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .info-box p {
+      font-size: 1rem;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fashionista News</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="contact.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="content">
+    <h2>Hubungi Redaksi Kami</h2>
+    <form action="#" method="post">
+      <label for="nama">Nama</label>
+      <input type="text" id="nama" name="nama" required>
+
+      <label for="nomor">Nomor HP</label>
+      <input type="tel" id="nomor" name="nomor" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="pesan">Pesan</label>
+      <textarea id="pesan" name="pesan" placeholder="Kirim saran atau berita fashion terbaru..." required></textarea>
+
+      <button type="submit" class="btn">Kirim</button>
+    </form>
+
+    <!-- Informasi tambahan -->
+    <section class="info-pribadi">
+      <h3>Informasi Tambahan</h3>
+      <div class="info-box">
+        <p><strong>Nama: Desta Bayu s</strong></p>
+        <p><strong>Nomor: 16</strong></p>
+        <p><strong>Kelas: XI TJKT 3</div></strong></p>
+      </div>
+    </section>
+
+    <div class="map">
+      <h3>Lokasi Kantor Redaksi</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.36277090772!2d110.8017420758834!3d-7.535354674379156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a141d0552faef%3A0x4e6cee6044e465c7!2sSMK%20Negeri%209%20Surakarta!5e0!3m2!1sid!2sid!4v1764320370985!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fashionista News</p>
+  </footer>
+</body>
+</html>

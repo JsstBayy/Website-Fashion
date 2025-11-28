@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashionista News - Home</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    nav a:hover, nav a.active {
+      color: #f39c12;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .hero h2 {
+      font-size: 2.8rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin: 10px 0 20px;
+    }
+    .btn {
+      background-color: #f39c12;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #d78b0b;
+    }
+    .latest {
+      padding: 50px 10%;
+      text-align: center;
+    }
+    .latest h3 {
+      margin-bottom: 30px;
+      font-size: 1.8rem;
+      color: #111;
+    }
+    .news-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .news-card {
+      width: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      background: white;
+      transition: transform 0.3s ease;
+    }
+    .news-card:hover {
+      transform: translateY(-5px);
+    }
+    .news-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .news-card .info {
+      padding: 15px;
+      text-align: left;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fashionista News</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="tentang.html">Tentang</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Highlight Tren Fashion 2025</h2>
+    <p>Kabar terbaru dari dunia mode lokal & internasional.</p>
+    <a href="berita.html" class="btn">Baca Berita Lengkap</a>
+  </section>
+
+  <section class="latest">
+    <h3>Berita Terbaru</h3>
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="news">
+        <div class="info">
+          <h4>Kolaborasi Fashionista x Desainer Muda</h4>
+          <p>Kolaborasi baru yang mengangkat karya desainer lokal ke dunia internasional.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://fashionweekonline.com/wp-content/uploads/2025/03/Time-Fall-Winter-2025-Collection-Featured-1000x580.jpg" alt="runway">
+        <div class="info">
+          <h4>Runway Paris 2025</h4>
+          <p>Gaya elegan dengan sentuhan klasik mendominasi panggung mode tahun ini.</p>
+        </div>
+      </div>
+      <div class="news-card">
+        <img src="https://laruna.id/wp-content/webp-express/webp-images/uploads/2025/06/ootd-warna-pastel.jpg.webp" alt="trend">
+        <div class="info">
+          <h4>Warna Pastel Jadi Tren Musim Dingin</h4>
+          <p>Pastel lembut kembali populer di kalangan fashionista dunia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fashionista News</p>
+  </footer>
+</body>
+</html>
